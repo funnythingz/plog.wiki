@@ -1,1 +1,1 @@
-Welcome to the plog wiki!
+[statement Plog ](https://github.com/funnythingz/plog/wiki/statement-Plog)
